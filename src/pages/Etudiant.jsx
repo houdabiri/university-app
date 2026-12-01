@@ -19,6 +19,7 @@ function Etudiant(){
           ...nouvelEtudiant,
           id: Date.now(),
         };
+        setEtudiants((anciensEtudiants)=>[...anciensEtudiants,etudiantAvecId]);
     };
 
     function supprimerEtudiant(id){

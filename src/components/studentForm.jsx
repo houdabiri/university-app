@@ -26,7 +26,7 @@ function StudentForm({
             ville:ville,
             image:image,
         };
-        if (!validerFormulaire()){
+        if (!validerFormulaire){
             return;
         }
         if (etudiantModifier){
@@ -138,7 +138,7 @@ function StudentForm({
                    onChange={(e)=>{
                        const fichier=e.target.files[0];
                        if (fichier){
-                           setimage(url.createObjectURL(fichier));
+                           setimage(URL.createObjectURL(fichier));
                        }
                    }}
                    ></input>
